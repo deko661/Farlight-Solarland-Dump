@@ -1,0 +1,19 @@
+# OS files
+Thumbs.db
+*.swp
+*.swo
+.DS_Store
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Compiled
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.dll
+*.lib
